@@ -1,1 +1,2 @@
 # Sherlock-and-the-Valid-String-algo
+This code solves the Sherlock and the Valid String problem by determining if all characters in a string appear with the same frequency or can be made equal by removing just one character. It first counts character frequencies, then analyzes the frequency distribution to check validity conditions. The string is valid if all frequencies are equal, or if removing one character from either the least or most frequent group would equalize all frequencies.
